@@ -1,0 +1,39 @@
+body{
+  background-image: url('fundo.png');
+  background-position: fixed;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#limite{
+  width: 900px;
+}
+a{
+  text-decoration: none;
+  color: #9BB4C0;
+
+}
+.nav{
+   color: #9BB4C0;
+  font-weight: bold;
+  background-color: #778873;
+  height: 70px;
+  padding-left: 10px;
+  align-content: center;
+}
+h3{
+  color: #888;
+}
+#sobre{
+  padding: 10px;
+  background-color: #fff;
+}
+
+footer{
+  font-weight: bold;
+  margin-top: 10px;
+  text-align: center;
+}
+
+#sobre img{
+  border: 10px solid #888888;
+}
